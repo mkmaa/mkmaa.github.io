@@ -1,29 +1,29 @@
 {
   "total": {
-    "citations": 97,
+    "citations": 109,
     "h_index": 4,
     "i10_index": 2
   },
   "papers": [
     {
       "title": "A closer look at deep learning methods on tabular datasets",
-      "citations": 64,
+      "citations": 70,
       "year": 2024
     },
     {
       "title": "Representation learning for tabular data: A comprehensive survey",
-      "citations": 19,
+      "citations": 24,
+      "year": 2025
+    },
+    {
+      "title": "TALENT: A tabular analytics and learning toolbox",
+      "citations": 8,
       "year": 2025
     },
     {
       "title": "Understanding the limits of deep tabular methods with temporal shift",
       "citations": 7,
       "year": 2025
-    },
-    {
-      "title": "TALENT: A tabular analytics and learning toolbox",
-      "citations": 7,
-      "year": 2024
     },
     {
       "title": "Feature-aware Modulation for Learning from Temporal Tabular Data",
